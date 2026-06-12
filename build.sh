@@ -1,6 +1,7 @@
 #!/bin/sh
 
+coreutils rm -rf docs/
+dx bundle --web --out-dir docs/
+coreutils mv -t docs/ docs/public/*
 touch docs/.nojekyll
-dx bundle --web --out-dir docs
-mv docs/public/* docs/
-
+coreutils rm -rf docs/public/
