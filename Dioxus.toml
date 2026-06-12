@@ -1,6 +1,7 @@
 [application]
 
 [web.app]
+base_path = "play-dioxus"
 
 # HTML title tag content
 title = "play-dioxus"

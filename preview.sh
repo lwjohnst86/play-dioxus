@@ -1,3 +1,3 @@
 #!/bin/sh
 
-miniserve --index docs/index.html
+(cd docs/ && miniserve --index index.html)
